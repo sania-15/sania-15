@@ -79,7 +79,7 @@
 
 ### 📍 Find Me Here
 <p align="center">
-  <a href="https://www.linkedin.com/in/sania-dutta/"><img src="https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=linkedin"></a>
+  <a href="https://www.linkedin.com/in/sania-dutta-a6026a227/"><img src="https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=linkedin"></a>
   <a href="mailto:saniadutta15ai@gmail.com"><img src="https://img.shields.io/badge/-Email-c14438?style=flat-square&logo=gmail&logoColor=white"></a>
   <a href="mailto:saniadutta@outlook.com"><img src="https://img.shields.io/badge/Outlook-0078D4?style=flat-square&logo=microsoft-outlook&logoColor=white" />
   <a href="https://www.instagram.com/annysstudio/"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=flat-square&logo=instagram&logoColor=white"></a>
