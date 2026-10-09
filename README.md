@@ -1,7 +1,7 @@
 
 <h1 align="center">✨ Sania Dutta✨</h1>
 <p align="center">
-  <i>Biomedical Engineering + AI + Chaos Energy 💥</i><br>
+  <i>Biomedical Engineering + AI  💥</i><br>
   <b>Trying to make sense of biosignals, pixels, and graphs</b>
 </p>
 
