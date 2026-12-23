@@ -49,11 +49,21 @@ Fibroid size is often estimated with a quick formula that assumes a smooth egg s
 | 🔬 **INFODEMIC 2.0** | Simulation | Graph-based model of how misinformation spreads |
 
 ---
-
 ### 🛠️ Toolbox
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,r,matlab,tensorflow,sklearn,anaconda,git,github,vscode,unity,arduino" alt="Python, R, MATLAB, TensorFlow, scikit-learn, Anaconda, Git, GitHub, VS Code, Unity, Arduino" />
-</p>
+
+**🩻 Medical imaging**<br>
+![MONAI](https://img.shields.io/badge/MONAI-F78DA7?style=flat-square) ![MRI and fMRI](https://img.shields.io/badge/MRI_%26_fMRI-F78DA7?style=flat-square) ![NIfTI](https://img.shields.io/badge/NIfTI-F78DA7?style=flat-square) ![NiBabel](https://img.shields.io/badge/NiBabel-F78DA7?style=flat-square) ![Nilearn](https://img.shields.io/badge/Nilearn-F78DA7?style=flat-square) ![scikit-image](https://img.shields.io/badge/scikit--image-F78DA7?style=flat-square) ![StarDist](https://img.shields.io/badge/StarDist-F78DA7?style=flat-square) ![Cellpose](https://img.shields.io/badge/Cellpose-F78DA7?style=flat-square)
+
+**🤖 Machine learning**<br>
+![PyTorch](https://img.shields.io/badge/PyTorch-C3A6E8?style=flat-square) ![TensorFlow](https://img.shields.io/badge/TensorFlow-C3A6E8?style=flat-square) ![scikit-learn](https://img.shields.io/badge/scikit--learn-C3A6E8?style=flat-square) ![XGBoost](https://img.shields.io/badge/XGBoost-C3A6E8?style=flat-square) ![NetworkX](https://img.shields.io/badge/NetworkX-C3A6E8?style=flat-square)
+
+**📊 Code and data**<br>
+![Python](https://img.shields.io/badge/Python-9CC9F0?style=flat-square) ![R](https://img.shields.io/badge/R-9CC9F0?style=flat-square) ![MATLAB](https://img.shields.io/badge/MATLAB-9CC9F0?style=flat-square) ![pandas](https://img.shields.io/badge/pandas-9CC9F0?style=flat-square) ![NumPy](https://img.shields.io/badge/NumPy-9CC9F0?style=flat-square) ![SciPy](https://img.shields.io/badge/SciPy-9CC9F0?style=flat-square) ![Anaconda](https://img.shields.io/badge/Anaconda-9CC9F0?style=flat-square) ![Git](https://img.shields.io/badge/Git-9CC9F0?style=flat-square)
+
+**🎨 3D, apps and hardware**<br>
+![Unity](https://img.shields.io/badge/Unity-F9C77E?style=flat-square) ![Streamlit](https://img.shields.io/badge/Streamlit-F9C77E?style=flat-square) ![Plotly](https://img.shields.io/badge/Plotly-F9C77E?style=flat-square) ![Arduino](https://img.shields.io/badge/Arduino-F9C77E?style=flat-square) ![LabVIEW](https://img.shields.io/badge/LabVIEW-F9C77E?style=flat-square)
+
+
 
 | What I do | What I use |
 |---|---|
