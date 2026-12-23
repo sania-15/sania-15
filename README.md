@@ -11,7 +11,7 @@
 ---
 
 ### 🧬 Who am I?
-- Born in India. Raised in Singapore. Based in Europe.
+- Born in India. Raised in Singapore. Based in Switzerland.
 - 🎓 Studying Medical Engineering at ETH Zurich, with a bachelor's in Biomedical Engineering from the Silesian University of Technology
 - 🩻 Into medical imaging, wearables and women's health
 - 💼 Looking for a MedTech or FemTech internship from the end of January 2027
