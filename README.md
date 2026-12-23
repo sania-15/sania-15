@@ -52,8 +52,18 @@ Fibroid size is often estimated with a quick formula that assumes a smooth egg s
 
 ### 🛠️ Toolbox
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,r,matlab,tensorflow,anaconda,git,github,arduino,unity,vscode" alt="Python, R, MATLAB, TensorFlow, Anaconda, Git, GitHub, Arduino, Unity, VS Code" />
+  <img src="https://skillicons.dev/icons?i=python,r,matlab,tensorflow,sklearn,anaconda,git,github,vscode,unity,arduino" alt="Python, R, MATLAB, TensorFlow, scikit-learn, Anaconda, Git, GitHub, VS Code, Unity, Arduino" />
 </p>
+
+| What I do | What I use |
+|---|---|
+| 🩻 **Medical imaging** | MRI and fMRI, NIfTI, NiBabel, Nilearn, scikit-image, StarDist, Cellpose |
+| 🫀 **Biosignals and wearables** | EEG, EMG, ECG, Fitbit data |
+| 🤖 **Machine learning** | TensorFlow, scikit-learn, XGBoost, NetworkX |
+| 📊 **Statistics and data** | R, pandas, NumPy, SciPy, Anaconda |
+| 🎨 **Apps and 3D** | Unity, Streamlit, Plotly |
+| 🔧 **Hardware** | Arduino, LabVIEW |
+| 🌱 **Learning next** | PyTorch, MONAI |
 
 ### 📍 Find me here
 <p align="center">
