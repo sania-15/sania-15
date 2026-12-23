@@ -1,107 +1,72 @@
-
-<h1 align="center">✨ Sania Dutta✨</h1>
+<h1 align="center">✨ Sania Dutta ✨</h1>
 <p align="center">
-  <i>Biomedical Engineering + AI  💥</i><br>
-  <b>Trying to make sense of biosignals, pixels, and graphs</b>
+  <i>Medical Engineering @ ETH Zurich</i><br>
+  <b>Building FemTech and medical imaging projects from scans, signals and code</b>
 </p>
 
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=F78DA7&center=true&vCenter=true&width=435&lines=final+year+bme+student+🧠;ai+for+health+is+my+thing;📿+hindu+vedas+fan;probably+cleaning+data+rn" alt="Typing SVG" />
-</div>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=F78DA7&center=true&vCenter=true&width=480&lines=medical+engineering+student;femtech+is+my+thing;hindu+vedas+fan;probably+cleaning+data+rn" alt="medical engineering student, femtech is my thing, hindu vedas fan, probably cleaning data rn" />
+</p>
 
 ---
 
 ### 🧬 Who am I?
-- Born in India. Raised in Singapore. Based in Europe. 
-- 🧠 Final year Biomedical Engineering student @ Silesian University of Technology
-- 💻 Playing with AI models, signal chaos, and weird health data
-- 🫀 Currently:
-  - Analysing **CAC plaque burden** with XGBoost + NetworkX
-  - Exploring **pressure point AI modeling** using a smart bed dataset (Temasek Polytechnic project)
-  - Finding cheap flights to hop on
-
+- Born in India. Raised in Singapore. Based in Europe.
+- 🎓 Studying Medical Engineering at ETH Zurich, with a bachelor's in Biomedical Engineering from the Silesian University of Technology
+- 🩻 Into medical imaging, wearables and women's health
+- 💼 Looking for a MedTech or FemTech internship from the end of January 2027
+- ✈️ Usually finding cheap flights to hop on
 
 ---
 
-### <h3 align="center">🌍 Where I've Wandered</h3>
-<p align="center">
-  <img src="https://twemoji.maxcdn.com/v/latest/72x72/1f1f8-1f1ec.png" width="25"/> <!-- SG -->
-  <img src="https://twemoji.maxcdn.com/v/latest/72x72/1f1ee-1f1f3.png" width="25"/> <!-- IN -->
-  <img src="https://twemoji.maxcdn.com/v/latest/72x72/1f1f2-1f1fe.png" width="25"/> <!-- MY -->
-  <img src="https://twemoji.maxcdn.com/v/latest/72x72/1f1ee-1f1e9.png" width="25"/> <!-- ID -->
-  <img src="https://twemoji.maxcdn.com/v/latest/72x72/1f1f9-1f1ed.png" width="25"/> <!-- TH -->
-  <img src="https://twemoji.maxcdn.com/v/latest/72x72/1f1fb-1f1f3.png" width="25"/> <!-- VN -->
-  <img src="https://twemoji.maxcdn.com/v/latest/72x72/1f1e6-1f1f9.png" width="25"/> <!-- AT -->
-  <img src="https://twemoji.maxcdn.com/v/latest/72x72/1f1f3-1f1f1.png" width="25"/> <!-- NL -->
-  <img src="https://twemoji.maxcdn.com/v/latest/72x72/1f1f5-1f1f1.png" width="25"/> <!-- PL -->
-  <img src="https://twemoji.maxcdn.com/v/latest/72x72/1f1e6-1f1ea.png" width="25"/> <!-- AE -->
-  <img src="https://twemoji.maxcdn.com/v/latest/72x72/1f1ea-1f1f8.png" width="25"/> <!-- ES -->
-  <img src="https://twemoji.maxcdn.com/v/latest/72x72/1f1f1-1f1fa.png" width="25"/> <!-- LU -->
-  <img src="https://twemoji.maxcdn.com/v/latest/72x72/1f1ea-1f1ea.png" width="25"/> <!-- EE -->
-  <img src="https://twemoji.maxcdn.com/v/latest/72x72/1f1ed-1f1f7.png" width="25"/> <!-- HR -->
-  <img src="https://twemoji.maxcdn.com/v/latest/72x72/1f1f2-1f1ea.png" width="25"/> <!-- ME -->
-  <img src="https://twemoji.maxcdn.com/v/latest/72x72/1f1e7-1f1e6.png" width="25"/> <!-- BA -->
-  <img src="https://twemoji.maxcdn.com/v/latest/72x72/1f1ee-1f1f9.png" width="25"/> <!-- IT -->
-  <img src="https://twemoji.maxcdn.com/v/latest/72x72/1f1f7-1f1f4.png" width="25"/> <!-- RO -->
-  <img src="https://twemoji.maxcdn.com/v/latest/72x72/1f1e7-1f1ec.png" width="25"/> <!-- BG -->
-  <img src="https://twemoji.maxcdn.com/v/latest/72x72/1f1e9-1f1ea.png" width="25"/> <!-- DE -->
-  <img src="https://twemoji.maxcdn.com/v/latest/72x72/1f1e8-1f1ff.png" width="25"/> <!-- CZ -->
-  <img src="https://twemoji.maxcdn.com/v/latest/72x72/1f1eb-1f1f7.png" width="25"/> <!-- FR -->
-  <img src="https://twemoji.maxcdn.com/v/latest/72x72/1f1e9-1f1f0.png" width="25"/> <!-- DK -->
-</p>
+### 🌸 Featured: Fibroid volume builder
 
-### <H3 align="center">🛠️ Toolboxes</h3>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,matlab,anaconda,tensorflow,unity,arduino,vscode" />
-</p>
+<a href="https://github.com/sania-15/fibroid-volume-builder">
+  <img src="https://raw.githubusercontent.com/sania-15/fibroid-volume-builder/main/docs/shape_result.png" alt="Four fibroids from smooth to very lumpy. The quick volume formula was more than 20% off for 12%, 45%, 68% and 79% of them" />
+</a>
+
+Fibroid size is often estimated with a quick formula that assumes a smooth egg shape. I built a Python tool that measures fibroids in 3D from MRI outlines and used it on 300 patients' scans. **The formula was more than 20% off for 72% of lumpy fibroids, but only 12% of smooth ones.**
+
+[See the project →](https://github.com/sania-15/fibroid-volume-builder)
+
+*The fibroids pictured are invented examples, not patients. For research only, not medical decisions.*
 
 ---
 
-### 🧪 Current Projects
+### 🔭 Working on now
+- ⌚ **Wearables and the menstrual cycle** (R, self-project): do skin temperature, resting heart rate and heart rate variability from a Fitbit change across the cycle? I'm using it to put my biostatistics module into practice.
+- 🧹 Tidying up my older projects so I can share them here
+
+### 🧪 Earlier projects
 | Project | Type | Summary |
-|--------|------|---------|
-| 🔬 **INFODEMIC 2.0** | Simulation | Graph-based model of misinformation spread (DGX A100 powered 🚀) |
-| 🧠 **Seizure Prediction** | Deep Learning | EEG + EMG with LSTM & CNN-BiLSTM (IEEE EMBS internship) |
-| 🧫 **Histology AI** | Segmentation | Nuclear heterogeneity in H&E images with StarDist & Cellpose |
-| ❤️ **Heart Risk App** | Streamlit GUI | Real-time heart disease prediction using .sav model |
-| 💻 **ECG Stimulator** | Hardware + LabVIEW | Microprocessor-based ECG signal generator for med training |
+|---|---|---|
+| 🧠 **Seizure prediction** | Deep learning | EEG and EMG with LSTM and CNN-BiLSTM (IEEE EMBS internship) |
+| 🫀 **Coronary plaque burden** | Machine learning | Coronary artery calcium (CAC) analysis with XGBoost and NetworkX |
+| 🛏️ **Smart bed pressure points** | Machine learning | Pressure point modelling from smart bed data (Temasek Polytechnic) |
+| 🧫 **Histology AI** | Segmentation | Nuclear heterogeneity in H&E images with StarDist and Cellpose |
+| ❤️ **Heart risk app** | Streamlit app | Heart disease risk prediction from a trained model |
+| 💻 **ECG stimulator** | Hardware + LabVIEW | Microprocessor-based ECG signal generator for medical training |
+| 🔬 **INFODEMIC 2.0** | Simulation | Graph-based model of how misinformation spreads |
 
 ---
 
-### 📸 Aesthetic Gallery (click-worthy)
+### 🛠️ Toolbox
 <p align="center">
-  <img src="https://github.com/yourusername/yourproject/blob/main/images/sample1.png" width="150" />
-  <img src="https://github.com/yourusername/yourproject/blob/main/images/sample2.png" width="150" />
-  <img src="https://github.com/yourusername/yourproject/blob/main/images/sample3.png" width="150" />
+  <img src="https://skillicons.dev/icons?i=python,r,matlab,tensorflow,anaconda,git,github,arduino,unity,vscode" alt="Python, R, MATLAB, TensorFlow, Anaconda, Git, GitHub, Arduino, Unity, VS Code" />
+</p>
+
+### 📍 Find me here
+<p align="center">
+  <a href="https://www.linkedin.com/in/sania-dutta-a6026a227/"><img src="https://img.shields.io/badge/-LinkedIn-blue?style=flat-square" alt="LinkedIn"></a>
+  <a href="mailto:saniadutta15ai@gmail.com"><img src="https://img.shields.io/badge/-Email-c14438?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="mailto:saniadutta@outlook.com"><img src="https://img.shields.io/badge/-Outlook-0078D4?style=flat-square" alt="Outlook"></a>
 </p>
 
 ---
 
-### 📍 Find Me Here
 <p align="center">
-  <a href="https://www.linkedin.com/in/sania-dutta-a6026a227/"><img src="https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=linkedin"></a>
-  <a href="mailto:saniadutta15ai@gmail.com"><img src="https://img.shields.io/badge/-Email-c14438?style=flat-square&logo=gmail&logoColor=white"></a>
-  <a href="mailto:saniadutta@outlook.com"><img src="https://img.shields.io/badge/Outlook-0078D4?style=flat-square&logo=microsoft-outlook&logoColor=white" />
-  <a href="https://www.instagram.com/annysstudio/"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=flat-square&logo=instagram&logoColor=white"></a>
+  <b>Where I've wandered</b><br>
+  🇸🇬 🇮🇳 🇲🇾 🇮🇩 🇹🇭 🇻🇳 🇦🇹 🇳🇱 🇵🇱 🇦🇪 🇪🇸 🇱🇺 🇪🇪 🇭🇷 🇲🇪 🇧🇦 🇮🇹 🇷🇴 🇧🇬 🇩🇪 🇨🇿 🇫🇷 🇩🇰 🇨🇭 🇲🇹
 </p>
 
----
-
-### ✨ Just a Girl with a .ipynb and a Dream
-> “Making graphs, catching spikes, and probably overfitting.”
-
-
-<!--
-**sania-15/sania-15** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center"><i>Just a girl with a .ipynb and a dream ✨<br>Making graphs, catching spikes, and probably overfitting.</i></p>
